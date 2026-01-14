@@ -1,0 +1,56 @@
+# HFT Lab Environment for Mac Studio M3 Ultra
+# Optimized for LOB Data Processing and Diffusion Model Training
+name: hft_lab
+
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  # Core Python
+  - python=3.11
+
+  # Data Processing (conda-forge for M3 optimization)
+  - numpy>=1.26
+  - pandas>=2.1
+  - scipy>=1.12
+  - pyarrow>=15.0
+
+  # Visualization
+  - matplotlib>=3.8
+  - seaborn>=0.13
+
+  # Jupyter
+  - jupyter>=1.0
+  - ipykernel>=6.0
+  - ipywidgets>=8.0
+
+  # Utilities
+  - tqdm>=4.66
+  - pyyaml>=6.0
+  - rich>=13.0  # Better console output
+
+  # pip packages (not available in conda or need specific versions)
+  - pip>=23.0
+  - pip:
+      # PyTorch with MPS support (auto-detected on M3)
+      - torch>=2.2
+      - torchvision>=0.17
+
+      # Fast DataFrame processing (Polars is MUCH faster on M3)
+      - polars>=0.20
+
+      # Binance API
+      - binance-futures-connector>=4.0
+      - websockets>=12.0
+
+      # Kaggle API
+      - kaggle>=1.6
+
+      # Async support
+      - aiohttp>=3.9
+      - aiofiles>=23.0
+
+      # Data validation
+      - pandera>=0.18

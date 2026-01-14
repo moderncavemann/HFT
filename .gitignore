@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Data files
+data/raw/
+data/processed/*.npz
+data/processed/*.csv
+*.h5
+*.hdf5
+
+# Checkpoints (too large for git)
+checkpoints/
+checkpoints_*/
+*.pt
+
+# Logs
+*.log
+logs/
+
+# Evaluation results (can be regenerated)
+evaluation_results/
+evaluation_results_*/
+trajectory_results/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Generated images (optional - comment out if you want to keep)
+# *.png
+# *.jpg
+# *.jpeg
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
